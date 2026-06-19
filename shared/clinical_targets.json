@@ -1,0 +1,10 @@
+{
+  "targets": [
+    { "label": "I10", "description_tr": "Hipertansiyon", "description_en": "Hypertension" },
+    { "label": "D50", "description_tr": "Demir eksikliği anemisi", "description_en": "Iron deficiency anemia" },
+    { "label": "E03", "description_tr": "Hipotiroidi", "description_en": "Hypothyroidism" }
+  ],
+  "risk_bands": ["low", "medium", "high"],
+  "event_types": ["DX", "LAB", "RX"],
+  "model_version": "clinical_xgb_v1"
+}

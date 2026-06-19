@@ -1,0 +1,55 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+apps/web/node_modules/
+.next/
+apps/web/.next/
+out/
+dist/
+*.tsbuildinfo
+
+# Logs and local runtime files
+logs/
+*.log
+*.tmp
+
+# Raw clinical data and generated datasets
+Check-Up - Data/
+Ex - Data/
+*.csv
+!tani_kodu_sayim_hasta_bazinda.example.csv
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+
+# Model artifacts and generated reports
+artifacts*/
+*.joblib
+*.pkl
+*.model
+
+# Office / local presentation artifacts
+*.docx
+*.pptx
+*.xlsx
+
+# Local scratch / unrelated tools
+andrej-karpathy-skills/
+KARPATHY_SKILL_INSTALLED.md

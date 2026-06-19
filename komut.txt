@@ -1,0 +1,25 @@
+Backend:
+
+cd C:\Users\YOUR_USER\Downloads\bitirme_1
+.\.venv\Scripts\Activate.ps1
+
+$env:DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@localhost:5432/clinical_assistant"
+$env:MODEL_ARTIFACT_DIR="artifacts_full_r2_visit_dx_mt0_clinical_calibrated"
+$env:LLM_PROVIDER="runpod"
+$env:LLM_BASE_URL="https://YOUR_POD_ID-8000.proxy.runpod.net/v1"
+$env:LLM_API_KEY="sk-YOUR_POD_ID_OR_CUSTOM_KEY"
+$env:LLM_MODEL="Qwen/Qwen3-8B"
+$env:LLM_TIMEOUT_SECONDS="45"
+$env:LLM_MAX_INPUT_CHARS="1000"
+$env:LLM_MAX_OUTPUT_TOKENS="500"
+
+uvicorn apps.api.app.main:app --reload --port 8000
+
+Frontend:
+
+cd C:\Users\YOUR_USER\Downloads\bitirme_1\apps\web
+$env:NEXT_PUBLIC_API_BASE_URL="http://127.0.0.1:8000"
+npm run dev
+
+Demo patient:
+ANON_016582
